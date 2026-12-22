@@ -71,12 +71,12 @@
     {
         if (useExample)
         {
-            string[] exampleInput = File.ReadAllLines($"./puzzleInputFiles/exampleInputDay1.txt");
+            string[] exampleInput = File.ReadAllLines($"./puzzleInputFiles/exampleInputDay{day}.txt");
             return exampleInput;
         }
         else
         {
-            string[] puzzleInput = File.ReadAllLines($"./puzzleInputFiles/puzzleInputDay1.txt");
+            string[] puzzleInput = File.ReadAllLines($"./puzzleInputFiles/puzzleInputDay{day}.txt");
             return puzzleInput;
         }
     }
